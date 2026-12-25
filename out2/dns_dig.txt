@@ -1,0 +1,49 @@
+== 1.1.1.1 production-api.flashnet.xyz
+== 1.1.1.1 production-api-b.flashnet.xyz
+== 1.1.1.1 production-spark.flashnet.xyz
+== 1.1.1.1 production-rfq.flashnet.xyz
+== 1.1.1.1 production-rewards.flashnet.xyz
+== 1.1.1.1 production-orchestration.flashnet.xyz
+== 1.1.1.1 api.flashnet.xyz
+104.18.22.148
+104.18.23.148
+== 1.1.1.1 api-b.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 1.1.1.1 2.spark.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 1.1.1.1 amm.flashnet.xyz
+== 8.8.8.8 production-api.flashnet.xyz
+== 8.8.8.8 production-api-b.flashnet.xyz
+== 8.8.8.8 production-spark.flashnet.xyz
+== 8.8.8.8 production-rfq.flashnet.xyz
+== 8.8.8.8 production-rewards.flashnet.xyz
+== 8.8.8.8 production-orchestration.flashnet.xyz
+== 8.8.8.8 api.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 8.8.8.8 api-b.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 8.8.8.8 2.spark.flashnet.xyz
+104.18.22.148
+104.18.23.148
+== 8.8.8.8 amm.flashnet.xyz
+== 9.9.9.9 production-api.flashnet.xyz
+== 9.9.9.9 production-api-b.flashnet.xyz
+;; communications error to 9.9.9.9#53: timed out
+== 9.9.9.9 production-spark.flashnet.xyz
+== 9.9.9.9 production-rfq.flashnet.xyz
+== 9.9.9.9 production-rewards.flashnet.xyz
+== 9.9.9.9 production-orchestration.flashnet.xyz
+== 9.9.9.9 api.flashnet.xyz
+104.18.22.148
+104.18.23.148
+== 9.9.9.9 api-b.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 9.9.9.9 2.spark.flashnet.xyz
+104.18.23.148
+104.18.22.148
+== 9.9.9.9 amm.flashnet.xyz

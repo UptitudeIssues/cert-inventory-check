@@ -1,0 +1,32 @@
+fofa cert="flashnet.xyz" 200 73526
+fofa cert="spark.flashnet.xyz" 200 73564
+fofa cert="amm.flashnet.xyz" 200 73546
+fofa cert="*.flashnet.xyz" 200 73528
+fofa cert="garden.finance" 200 73528
+fofa domain="flashnet.xyz" 200 73528
+fofa domain="dealpulley.com" 200 73546
+hunter cert="flashnet.xyz" 200 1265
+hunter cert="spark.flashnet.xyz" 200 1265
+shodan ssl.cert.serial:0ba9bcfcb4b06e8b2942c2e1443b8b38 403 5415
+shodan ssl:"2.spark.flashnet.xyz" 403 5335
+shodan ssl:"spark.flashnet.xyz" 403 5319
+shodan hostname:flashnet.xyz 403 5298
+shodan ssl.cert.subject.CN:flashnet.xyz 403 5346
+https://api.threatminer.org/v2/domain.php?q=flashnet.xyz&rt=5 522 16
+https://api.threatminer.org/v2/domain.php?q=dealpulley.com&rt=5 522 16
+https://api.threatminer.org/v2/domain.php?q=garden.finance&rt=5 522 16
+https://api.subdomain.center/?domain=flashnet.xyz 200 2710
+https://api.subdomain.center/?domain=garden.finance 200 3888
+https://api.subdomain.center/?domain=btcfi.wtf 200 8981
+https://api.hackertarget.com/hostsearch/?q=flashnet.xyz 200 1213
+https://api.hackertarget.com/hostsearch/?q=garden.finance 200 1201
+https://api.hackertarget.com/hostsearch/?q=dealpulley.com 200 2408
+https://api.hackertarget.com/hostsearch/?q=btcfi.wtf 200 2531
+https://dns.bufferover.run/dns?q=.flashnet.xyz 000 
+https://jldc.me/anubis/subdomains/flashnet.xyz 301 167
+https://jldc.me/anubis/subdomains/garden.finance 301 167
+https://jldc.me/anubis/subdomains/dealpulley.com 301 167
+https://urlscan.io/api/v1/search/?q=domain:flashnet.xyz&size=100 200 101
+https://urlscan.io/api/v1/search/?q=domain:dealpulley.com&size=100 200 101
+rapiddns 200 56661
+crt serial1 404 253
