@@ -1,0 +1,309 @@
+[
+	{
+		"id": "19046988407",
+		"tbs_sha256": "74d63f4cf52cf917fc4ec012ba2eb690003edbee49cb2ef6de14f8399dec7b2a",
+		"cert_sha256": "d92d56a63a0ee03746c3aac75c904f3151892e1b6946a01b2dabd4d563103de6",
+		"dns_names": [
+			"25813758.sni.cloudflaressl.com",
+			"gos.btcfi.wtf"
+		],
+		"pubkey_sha256": "7fd70f590e6fadc28affa8add73b3531c5f8e9b15c284a7f09166cc8c89ec2d8",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-16T04:24:20Z",
+		"not_after": "2027-02-14T03:24:08Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19050680630",
+		"tbs_sha256": "d82c4495b74ff149627204ea5605e7796edfcf5d6df75595fbd6dfa9cd57bf6e",
+		"cert_sha256": "bd42cd5baca898f204a29c0965d549eae29c26cf0e9d42f33ba10d85dcd4dc00",
+		"dns_names": [
+			"25813758.sni.cloudflaressl.com",
+			"gos.btcfi.wtf"
+		],
+		"pubkey_sha256": "84d87225c3f83633ae20a426de874695914243f5b5fbc8656098a8b21826e2c5",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-16T08:45:49Z",
+		"not_after": "2027-03-16T09:45:38Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19050691883",
+		"tbs_sha256": "63bfbae4fa43306c8f89de1f99b62a0915591955eff230321959cd9b5020dfaa",
+		"cert_sha256": "faa4fa2264ed67d8e174d3bba4af26640a576ca11cee320969b9c5e338320c42",
+		"dns_names": [
+			"25813758.sni.cloudflaressl.com",
+			"gos.btcfi.wtf"
+		],
+		"pubkey_sha256": "db5ba471babf598a8bf746efa3085801b0579381533916dfa3439d8c9f1cf1fd",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-16T08:46:02Z",
+		"not_after": "2027-02-14T07:45:55Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073490953",
+		"tbs_sha256": "f7af48e0bf5d6fcedf6af91a58472aae5a2f80f0d24e15130ad0fcf0f585a65c",
+		"cert_sha256": "42340a2be5ae5aeb2bda516b15e44e49f8bedc3c6add937c399fc2c7ebc4eb3f",
+		"dns_names": [
+			"hnw5xx73bg89n9c9uodxcvxe.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "a572f593034252c0c8d08444fac9b7869fb93cdeba2ae9f0904c2ced2cef65df",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-17T11:33:25Z",
+		"not_after": "2027-03-17T11:33:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073491813",
+		"tbs_sha256": "cd5c51de4cc4c1495a366e8acadd8bfff8ec8def643f7f7a0a93ff7666365f3a",
+		"cert_sha256": "4dfdf83dcf226d9c0b018d8628167ed22a224470732c057613c93679df774b52",
+		"dns_names": [
+			"w141e9bp330kemzum2xpo5td.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "a9c6ea17e325570688c0e5ab851bd402b53916ea384bc053bb34cf81d4de1414",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-17T11:33:18Z",
+		"not_after": "2027-03-17T11:33:17Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073493930",
+		"tbs_sha256": "5f6fd964c08cd00c43836a9c276035e9fa06504c5c561726bff5aa0dc7e69e2e",
+		"cert_sha256": "ba6385a8cef1b5bfb7430ea8253bef0dd28e111acbdc193b13af0dc44871c7ce",
+		"dns_names": [
+			"o8c1w5080h41ztz08rhpowyd.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "cfde66a9a0da6dc94a0938a512c1b9836ec065f8dc74bc15e6b158d75562e3ea",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-17T11:33:40Z",
+		"not_after": "2027-03-17T11:33:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073494268",
+		"tbs_sha256": "4929e5bcdd1b1b468a34b80fe7d652b3ec5cd5daee2910050b79514d9bd4f41e",
+		"cert_sha256": "047a99086e55cf91d10934f79e3b2723e1337d8fd6f69bc0ca5cd0b75a9f0cb8",
+		"dns_names": [
+			"o5m25fr9kho9z9z35pz47j8w.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "15a409f48b82776e8a1acad3f37f844d726e5804582ac4c6b4b7676afab09b0c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-17T11:33:33Z",
+		"not_after": "2027-03-17T11:33:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073497857",
+		"tbs_sha256": "d225daf9e53853d0ee644a1fca537f6a077a2e50c915db824f47541651030ce6",
+		"cert_sha256": "fdbb8228f4c65829c4485edaaadc42dbc8566dc48187d7c828c376d75c4111a1",
+		"dns_names": [
+			"gitea-zt1sjgdrbyypf3z6rc14oq9n.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "d08bd20567d3eb7e14396852f5766ff9fa7c3abd11051135265315b5f1f57167",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-17T11:34:00Z",
+		"not_after": "2027-03-17T11:33:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19073499423",
+		"tbs_sha256": "09e782aeeb60cadcf448bf7c1bf027329d91c9db5999cf54fa76be903b09e8ab",
+		"cert_sha256": "14d9f93714d98b8a30fd9de534b8976b19f4be6890f3bf77ee4f2a3b641bb3ee",
+		"dns_names": [
+			"packages.coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "1132b58033246d2f39508d1b94511d4e243c17349dcde3b57d20e7e4df61311d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-17T11:34:07Z",
+		"not_after": "2027-03-17T11:34:06Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093847776",
+		"tbs_sha256": "bfbfedcb3efc46484b811148a0d806ed74a0efae78dd80c96f35cfd693589425",
+		"cert_sha256": "86d4c10926891abf9aaf34966dc9574811fa4e90fed3a1321a8d8b1ff5f26a24",
+		"dns_names": [
+			"tc3oxuikldwwa902aeddfsf2.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "da96a751506883dc7ca63c7b35d3b25ccb55dcea6ef2beaa174f4c66236de91b",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-18T11:33:24Z",
+		"not_after": "2027-03-18T11:33:23Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093858208",
+		"tbs_sha256": "cc37b84b281a25db86721eaa197ae3dad4d470ed35bb6e7a9db82e398fa5e9e7",
+		"cert_sha256": "76eb8578227234b5af2100fea8f16bbca8c8380630653244c43c49266866f953",
+		"dns_names": [
+			"sy5pn4upqxwyd6oybygtfp85.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "6f4af79ebc6333d9f8be37c0bfd53cd1e92eaf04d09690a4be0549d9197da596",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-18T11:33:41Z",
+		"not_after": "2027-03-18T11:33:40Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093861632",
+		"tbs_sha256": "0a5c0b1f906938845ceab67ee546090c7bfa4ba4fd381ea0eec949a013eb88ef",
+		"cert_sha256": "4f35a360720376bf9fea7462ac0894210c06a1cc2e2a631e5c48f3742826acef",
+		"dns_names": [
+			"zpu6wpr40sjuanv5mjktq0w1.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "83785d675174aadab6406db5922051d71ac5398c73e1669ed1c8f4cc5baacfb2",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-18T11:34:00Z",
+		"not_after": "2027-03-18T11:33:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093865971",
+		"tbs_sha256": "6a2a87c465a557f0cdde5233089d5e11e513ec87af409ba6a74ecf8b00b1deb4",
+		"cert_sha256": "9966e8263cf7f4a622d257677bd99fb04a866596f64e23ed460259f3fccd593a",
+		"dns_names": [
+			"g4fq5f1gj6mcn2vxqk3ui3us.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "f3134d1b4ed67652cf8fa890f85e8efd6c14a9d32a1492f2deed3301ae759d33",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-18T11:34:32Z",
+		"not_after": "2027-03-18T11:34:31Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093870269",
+		"tbs_sha256": "e9a35ff5bb7ad8987c09d77ce21a03f1abff4032b338b67fb5b195cd6d3c624a",
+		"cert_sha256": "c9df1f4928a11c1450bcfc4f1c08cc3bdb911efdc8e7aca2e9352ac351be5ad9",
+		"dns_names": [
+			"hermod.coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "1749ad5b0916216eeb85000541145bd02c0d47db4ebb307099a668b616f4c72e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-18T11:33:35Z",
+		"not_after": "2027-03-18T11:33:34Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093880475",
+		"tbs_sha256": "9becdafe252736f86dd9650811ba7f7aa40ed30835b835cd352ec63777185184",
+		"cert_sha256": "72f71a0231fe30b2a1000c2c9aa13eaef482e5c5fc28ca21eae5e7f79ae774a8",
+		"dns_names": [
+			"duz3cuj1qsx6d37647vdeadq.testnet-coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "ef6d6a9d64a6e0d4d7adc39cd8d2bb832896b8883c2e0d07e2a230dd7a4d23a0",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-18T11:34:16Z",
+		"not_after": "2027-03-18T11:34:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19093882533",
+		"tbs_sha256": "ac315107737c7d0cbb333e18e16f5c653751f43214c7b41b71bf2c7481615ce6",
+		"cert_sha256": "3a35b006be8fb21f82ca2a1c9926decc58fd68e368bddbd7dc16e75367b15b9e",
+		"dns_names": [
+			"dkgtn4afnmlf83mmeecf42fi.coolify.btcfi.wtf"
+		],
+		"pubkey_sha256": "1519b3912929bf728b67b054890b651c08540594196f403d1b4144134d5d586a",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-18T11:34:22Z",
+		"not_after": "2027-03-18T11:34:21Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

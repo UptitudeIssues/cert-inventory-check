@@ -1,0 +1,10 @@
+crt %.spark.flashnet.xyz 200 71902
+crt %.amm.flashnet.xyz 502 552
+crt %.admin.flashnet.xyz 200 30948
+crt %.flashnet.xyz 200 447682
+crt %.garden.finance 200 830744
+crt %.dealpulley.com 502 552
+crt %.btcfi.wtf 502 552
+crt %.makebitcoingreatagain.dev 502 552
+https://crt.sh/?q=flashnet.xyz&output=json 200 441558
+https://crt.sh/?Identity=%.flashnet.xyz&output=json 502 552

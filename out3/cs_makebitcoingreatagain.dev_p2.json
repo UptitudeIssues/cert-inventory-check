@@ -1,0 +1,404 @@
+[
+	{
+		"id": "18878809968",
+		"tbs_sha256": "48138feafd72367e65e70b3484e403b7a5ecc6f3a06b6c2cf95bc534303bee53",
+		"cert_sha256": "3032d42fbb604a75fbcaa8285be206b55f4484d9378a6d5f6a9602fba01b4a9d",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "2f1c823d6ee9a096344e042730c366117a59b58698c9253de7702e88fbc105d7",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-12-07T17:27:06Z",
+		"not_after": "2027-03-07T17:27:05Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18878828325",
+		"tbs_sha256": "294912b9079e6a32a60b3f7ae73815339e8da3d2a1cbca9e86c4dc9d19c8353c",
+		"cert_sha256": "ba5ab010eb59fa7da3b37f0e6ed509683f3f3582050ad2fc0615b3ee6deacb78",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "26867b1ffd46094f56ef270050d3cbf8468de9e049fb6c618ff6f6017eb673c9",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-07T17:26:47Z",
+		"not_after": "2027-03-07T17:26:46Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19018262594",
+		"tbs_sha256": "36e187dc54b85263e32529859a99652609b33f6ca542dbfd179d67c7b0a8f4c4",
+		"cert_sha256": "405a5d186b659205016bcefcccb2dd06f2606b05132e809314ababb39f9b9d27",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"*.stage.makebitcoingreatagain.dev",
+			"*.staging.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev",
+			"stage.makebitcoingreatagain.dev",
+			"staging.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "7e40c4bc4c815682d8f5ef8f622cdb537f5b95f535a12464874ab7029f604e0e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-14T16:47:40Z",
+		"not_after": "2027-03-14T17:45:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19018285964",
+		"tbs_sha256": "7fa5420ce49b0a323713b066f084e36e7a6c1cc01af08f5801e40527f04ff5fd",
+		"cert_sha256": "8776dc033c6325f962e0e1595522600e6bb90089661397499996e47cf74817f8",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"*.stage.makebitcoingreatagain.dev",
+			"*.staging.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev",
+			"stage.makebitcoingreatagain.dev",
+			"staging.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "7bc134abae7bac9d84cd6ab64dbd3756d56eb4f2892acbfa52b8cb4f511cdbf7",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-14T16:49:32Z",
+		"not_after": "2027-02-12T15:47:47Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19018403874",
+		"tbs_sha256": "e346fd3c09a68135642d53a504da20d0f5fb763391cb435d4fc32d45cf37f239",
+		"cert_sha256": "959cbbe04719c3c04e33cce48ae44ec62de4795acec581ad24063630aebfbba6",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"*.stage.makebitcoingreatagain.dev",
+			"*.staging.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev",
+			"stage.makebitcoingreatagain.dev",
+			"staging.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "aee232648637e12d696a49b1a06a407e5c52e3400489c48653233871ef5d9b67",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-14T16:59:04Z",
+		"not_after": "2027-02-12T15:58:46Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19018435038",
+		"tbs_sha256": "3818cc61adf594ae77fb37900712fdce7ad8a6bba310608152b148e7c132756b",
+		"cert_sha256": "1a65a419282a64782c2fcbbba97f6d58fec82f9e8ad1f437e2c592dc44b298ad",
+		"dns_names": [
+			"*.makebitcoingreatagain.dev",
+			"*.stage.makebitcoingreatagain.dev",
+			"*.staging.makebitcoingreatagain.dev",
+			"makebitcoingreatagain.dev",
+			"stage.makebitcoingreatagain.dev",
+			"staging.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "866c3b096a767c65db5935ead6e0d52cb831f2b843c2f1b07ff4da9aecfb683d",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-14T16:58:39Z",
+		"not_after": "2027-03-14T17:58:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19083169041",
+		"tbs_sha256": "9fa265f805abf086afa7a1fe1678be46445c862bb734dbb701cbaf7f3ef4f4c4",
+		"cert_sha256": "9369ae2db9df2a34444b38f10f5cd5b65d51e8b1f6eb3115d739a969f344ed17",
+		"dns_names": [
+			"daybreak-proxy.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "b914d8fe8b56301c2fe0af98412426ef28e313da8b92664ad7659321ec8c7924",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-17T22:57:05Z",
+		"not_after": "2027-03-17T23:54:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19083183292",
+		"tbs_sha256": "4efad0ba68c47c4d02a655fd2907f08efb888d530ab5a502d7582d418855c327",
+		"cert_sha256": "33a61be0b82c22c7215f441643dfeb29e3d1d95e76b576bac194427ae26519e2",
+		"dns_names": [
+			"daybreak-proxy.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "056cc15acd42ee13be362fd97729d875ed2e3f410a9ddb681c0cc5a024248d29",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-17T22:57:14Z",
+		"not_after": "2027-02-15T21:57:11Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19084296877",
+		"tbs_sha256": "dd52df03c4abebefab4f68051407576f04623ff56eab30ddb0fcedbf38ebcd70",
+		"cert_sha256": "8794d58459e660590e0b8f411d1f8f239928a74e897fea96ae36e5c84a0026b5",
+		"dns_names": [
+			"maestro-console.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "6176192546bc2d2e00956b911ad044a23c0eb681274c791791e6e77e9c58c2a4",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-18T00:15:07Z",
+		"not_after": "2027-02-15T23:15:00Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19084314533",
+		"tbs_sha256": "60479cdc32c9bbbdeb1d30fad2bd72b58e76fcd7c965e189f5d131dc91fb455b",
+		"cert_sha256": "1aa9a327184809d7a6a551596794adc5cdd54afd957d92162a00f00f36cbec9c",
+		"dns_names": [
+			"maestro-console.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "dbda9219c98ffc7223420d15de700e793e3df9a92d00897f89a48d3ba1c4a825",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-18T00:14:54Z",
+		"not_after": "2027-03-18T01:13:23Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19084623425",
+		"tbs_sha256": "16eda67d95e39bd7faf40c689329419251c4ca75cfd4a3b1fb9daa57fb76d077",
+		"cert_sha256": "c3fd0b99da425888b57bf74c8aa501999b1fdd52a3e7acce5c892cc35c7e2f21",
+		"dns_names": [
+			"maestro-console.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "cdeefde27e9fb8e072b3c1055951c9e7be54ffbd4a69bf91ae9613df5740fabf",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-18T00:36:56Z",
+		"not_after": "2027-03-18T01:36:42Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19084624520",
+		"tbs_sha256": "cd0fe517c149e8b5e635009cb9912d8e49acc593a8503798483093b92ab8c13b",
+		"cert_sha256": "11da93b6af1b62597202cce560be78434857379f934c3b4664078b5afaf86f05",
+		"dns_names": [
+			"maestro-console.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "294eb642bac8d4a822d7618773d509dbe543df96ae13b599fe7ad8ad5c9c2ffb",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-18T00:37:09Z",
+		"not_after": "2027-02-15T23:37:02Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19097352538",
+		"tbs_sha256": "1c8f6209e87eb3cb4ef221698a1ccae6bd439e88ca94c3fad80d4f188c7ddb3d",
+		"cert_sha256": "258e33303255c247aa4e73d5c9cdc1ed12e1b7490aea1c58efb70b6c84ebe68e",
+		"dns_names": [
+			"maestro.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "8c1ac22de6318a6f755f23d5752bdee38183046d2129080e41252e0fddd58605",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-18T15:21:00Z",
+		"not_after": "2027-02-16T14:20:57Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19097368185",
+		"tbs_sha256": "a993605a1be02b35e4543b26fc729c78907dbdb2ddae4b51f6fb98f9a5d303dc",
+		"cert_sha256": "c4e9368acd9f48b2ed3303b6eb062a2419971a4565015a14f254e5c269dbe191",
+		"dns_names": [
+			"maestro.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "e59fb2866c9ab294367dfacb2b2d5116f0416de836658b62292213383d83e9c7",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-18T15:20:51Z",
+		"not_after": "2027-03-18T16:19:20Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19100476770",
+		"tbs_sha256": "93fdb7600facf19ae6adae48991ac5698c7fff500f1ebdfe09e08716f61cd66a",
+		"cert_sha256": "42447a5884a5a89da977117098ebe843e269ff3181f7cfcc3a3206379d767fcf",
+		"dns_names": [
+			"maestro.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "0a334f97b7bad670ee85da98e280c1d778e3e180ece013984790d5972a5320fa",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-18T18:53:51Z",
+		"not_after": "2027-03-18T19:53:48Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19100482298",
+		"tbs_sha256": "ea28a2a3769293a9e1e521b94d0b4554766e70f2423bac13566c26cc7be2cca7",
+		"cert_sha256": "88fb8b3056ebe892dbbeb20c258e5009198399b01a5146ba9be16e231d689361",
+		"dns_names": [
+			"maestro.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "af3dfb7ca5bea884a61bb6d2be51bb1f0b1a0c0ca47b1a08c06a2f8b8a07ccc8",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "2c02eec7b5a9900458db537b10f3d9aa28ecf4fd81a3e450f7b8693c00c87272",
+			"name": "C=US, O=Google Trust Services, CN=WE6"
+		},
+		"not_before": "2026-12-18T18:54:14Z",
+		"not_after": "2027-02-16T17:53:57Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19171931586",
+		"tbs_sha256": "d63585f1a18c99be815bc90b64eecb7c506c458d681c66f65a4f3c188f780cef",
+		"cert_sha256": "cb82670963d5405b21546b2435e1a2bf51038f620cbaccc4653299927ac593ad",
+		"dns_names": [
+			"paseo-login.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "7e4e3bf124b3e208f609a2955323d593304e2b4ac6e5db626395aad785e80775",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "2c02eec7b5a9900458db537b10f3d9aa28ecf4fd81a3e450f7b8693c00c87272",
+			"name": "C=US, O=Google Trust Services, CN=WE6"
+		},
+		"not_before": "2026-12-22T08:03:14Z",
+		"not_after": "2027-02-20T07:03:08Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19171954424",
+		"tbs_sha256": "a65e9eeba4609f8831e76ecd894ecfed44d705956954293dbce14261e7add4a3",
+		"cert_sha256": "42f136bd434c1e36065e91af115c9e553ba48d4b7ecb739a351dc9367a0131d5",
+		"dns_names": [
+			"paseo-login.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "36854dd2215425d33a04dacb1cbace70739d10a1e22880da3debc1ddc16d3d1d",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-22T08:03:02Z",
+		"not_after": "2027-03-22T09:00:50Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19172940473",
+		"tbs_sha256": "3b231b468421a84f6c62f03e356781741e10bbc7ec8f5b1e3ef02616f50406a6",
+		"cert_sha256": "b4da1a8e18177ed46f7a78b469ca84e9f6304a463ea64cc9fd01124d6a19cb8f",
+		"dns_names": [
+			"paseo-login.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "88f741068ee535edf78387a9b670d8a92d88868720e2998e721f1dfb28d8c793",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-12-22T09:12:02Z",
+		"not_after": "2027-03-22T10:11:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19172941604",
+		"tbs_sha256": "eb4b1db835d0580f3edc97dab4fe38d60033d09a9ce129190d9cd965992bd51a",
+		"cert_sha256": "5ab9d459811dc17d0cb20d10336911155763afe39fddc77668ac913332fd1d39",
+		"dns_names": [
+			"paseo-login.makebitcoingreatagain.dev"
+		],
+		"pubkey_sha256": "20b921c0501661364f937674befb006c053a456fee3ead14ba70c22b425ad080",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "2c02eec7b5a9900458db537b10f3d9aa28ecf4fd81a3e450f7b8693c00c87272",
+			"name": "C=US, O=Google Trust Services, CN=WE6"
+		},
+		"not_before": "2026-12-22T09:12:12Z",
+		"not_after": "2027-02-20T08:12:08Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]
