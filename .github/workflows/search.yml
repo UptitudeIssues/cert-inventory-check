@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: collect
         run: |
-          set -u
+          set +e
           mkdir -p out2
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
           echo "egress $(curl -s -m 15 https://api.ipify.org) $(date -u +%FT%TZ)" > out2/meta.txt
@@ -36,7 +36,6 @@ jobs:
             echo "shodan ${s} ${code} $(wc -c < out2/shodan_${e}.html)" >> out2/status.txt
             sleep 2
           done
-          for e in 'https://www.shodan.io/search?query=ssl%3A%222.spark.flashnet.xyz%22' ; do :; done
           for u in "https://api.threatminer.org/v2/domain.php?q=flashnet.xyz&rt=5" "https://api.threatminer.org/v2/domain.php?q=dealpulley.com&rt=5" "https://api.threatminer.org/v2/domain.php?q=garden.finance&rt=5" "https://api.subdomain.center/?domain=flashnet.xyz" "https://api.subdomain.center/?domain=garden.finance" "https://api.subdomain.center/?domain=btcfi.wtf" "https://api.hackertarget.com/hostsearch/?q=flashnet.xyz" "https://api.hackertarget.com/hostsearch/?q=garden.finance" "https://api.hackertarget.com/hostsearch/?q=dealpulley.com" "https://api.hackertarget.com/hostsearch/?q=btcfi.wtf" "https://dns.bufferover.run/dns?q=.flashnet.xyz" "https://jldc.me/anubis/subdomains/flashnet.xyz" "https://jldc.me/anubis/subdomains/garden.finance" "https://jldc.me/anubis/subdomains/dealpulley.com" "https://urlscan.io/api/v1/search/?q=domain:flashnet.xyz&size=100" "https://urlscan.io/api/v1/search/?q=domain:dealpulley.com&size=100"; do
             f=$(echo "$u" | md5sum | cut -c1-10)
             code=$(curl -s -m 40 -A "$UA" -o "out2/f_${f}.out" -w '%{http_code}' "$u")
