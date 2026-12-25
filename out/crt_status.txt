@@ -8,3 +8,13 @@ crt btcfi.wtf 502 552
 crt makebitcoingreatagain.dev 502 552
 crt spark.flashnet.xyz 502 552
 crt %25.spark.flashnet.xyz 502 552
+crt %25.mainnet-coolify-new.dealpulley.com 200 4059
+crt flashnet.xyz 200 441558
+crt %25.flashnet.xyz 502 552
+crt dealpulley.com 200 606685
+crt %25.dealpulley.com 200 606685
+crt garden.finance 200 839354
+crt btcfi.wtf 502 552
+crt makebitcoingreatagain.dev 502 552
+crt spark.flashnet.xyz 502 552
+crt %25.spark.flashnet.xyz 502 552

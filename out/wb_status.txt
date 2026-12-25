@@ -2,3 +2,7 @@ wb dealpulley.com 200 292990
 wb flashnet.xyz 200 247003
 wb garden.finance 200 349730
 wb btcfi.wtf 200 91
+wb dealpulley.com 503 11832
+wb flashnet.xyz 503 11832
+wb garden.finance 503 11832
+wb btcfi.wtf 503 11832
