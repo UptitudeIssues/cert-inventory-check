@@ -1,0 +1,39 @@
+kong-admin.mainnet.btcfi.wtf 95.217.107.25 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin.mainnet.btcfi.wtf 95.217.107.25 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin.mainnet.btcfi.wtf 95.217.107.25 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.mainnet.btcfi.wtf 95.217.107.25 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.mainnet.btcfi.wtf 95.217.107.25 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.mainnet.btcfi.wtf 95.217.107.25 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin-api.mainnet.btcfi.wtf 95.217.107.25 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin-api.mainnet.btcfi.wtf 95.217.107.25 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin-api.mainnet.btcfi.wtf 95.217.107.25 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.testnet.btcfi.wtf 95.217.120.163 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10003 milliseconds
+api.testnet.btcfi.wtf 95.217.120.163 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.testnet.btcfi.wtf 95.217.120.163 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin.testnet.btcfi.wtf 95.217.120.163 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin.testnet.btcfi.wtf 95.217.120.163 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+kong-admin.testnet.btcfi.wtf 95.217.120.163 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+order-credentials-mainnet.prod.btcfi.wtf 65.109.18.60 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+order-credentials-mainnet.prod.btcfi.wtf 65.109.18.60 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+order-credentials-mainnet.prod.btcfi.wtf 65.109.18.60 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+solver-orders-mainnet.prod.btcfi.wtf 65.109.18.60 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+solver-orders-mainnet.prod.btcfi.wtf 65.109.18.60 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+solver-orders-mainnet.prod.btcfi.wtf 65.109.18.60 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+staking-distributor-mainnet.prod.btcfi.wtf 65.109.18.60 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+staking-distributor-mainnet.prod.btcfi.wtf 65.109.18.60 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+staking-distributor-mainnet.prod.btcfi.wtf 65.109.18.60 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.testnet.prod.btcfi.wtf 65.109.18.60 / => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10001 milliseconds
+api.testnet.prod.btcfi.wtf 65.109.18.60 /health => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+api.testnet.prod.btcfi.wtf 65.109.18.60 /v1/ping => 000 0 0.000000 |  | err=curl: (28) Connection timed out after 10002 milliseconds
+apisix-dashboard.staging.btcfi.wtf 162.55.81.185 / => 404 19 0.136199 | 404 page not found  | err=
+apisix-dashboard.staging.btcfi.wtf 162.55.81.185 /health => 404 19 0.136438 | 404 page not found  | err=
+apisix-dashboard.staging.btcfi.wtf 162.55.81.185 /v1/ping => 404 19 0.136110 | 404 page not found  | err=
+vault.staging.btcfi.wtf 162.55.81.185 / => 404 19 0.136064 | 404 page not found  | err=
+vault.staging.btcfi.wtf 162.55.81.185 /health => 404 19 0.136166 | 404 page not found  | err=
+vault.staging.btcfi.wtf 162.55.81.185 /v1/ping => 404 19 0.136107 | 404 page not found  | err=
+infisical.staging.btcfi.wtf 162.55.81.185 / => 404 19 0.136181 | 404 page not found  | err=
+infisical.staging.btcfi.wtf 162.55.81.185 /health => 404 19 0.135731 | 404 page not found  | err=
+infisical.staging.btcfi.wtf 162.55.81.185 /v1/ping => 404 19 0.135613 | 404 page not found  | err=
+erpc.staging.btcfi.wtf 162.55.81.185 / => 404 19 0.135982 | 404 page not found  | err=
+erpc.staging.btcfi.wtf 162.55.81.185 /health => 404 19 0.135990 | 404 page not found  | err=
+erpc.staging.btcfi.wtf 162.55.81.185 /v1/ping => 404 19 0.135862 | 404 page not found  | err=

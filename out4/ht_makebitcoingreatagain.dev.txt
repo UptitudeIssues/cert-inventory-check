@@ -1,0 +1,12 @@
+api.amm.makebitcoingreatagain.dev,104.26.12.49
+tv.amm.makebitcoingreatagain.dev,104.26.13.49
+api.makebitcoingreatagain.dev,104.26.12.49
+daybreak-proxy.makebitcoingreatagain.dev,172.67.71.104
+maestro.makebitcoingreatagain.dev,104.26.12.49
+maestro-console.makebitcoingreatagain.dev,172.67.71.104
+paseo-login.makebitcoingreatagain.dev,172.67.71.104
+releases.makebitcoingreatagain.dev,104.26.12.49
+rfq.makebitcoingreatagain.dev,104.26.12.49
+trade.stage.makebitcoingreatagain.dev,76.76.21.22
+tv.makebitcoingreatagain.dev,104.26.12.49
+updates.makebitcoingreatagain.dev,104.26.12.49

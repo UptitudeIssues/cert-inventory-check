@@ -1,0 +1,4 @@
+0.spark.flashnet.xyz,104.18.23.148
+1.spark.flashnet.xyz,104.18.22.148
+2.spark.flashnet.xyz,104.18.22.148
+soi.spark.flashnet.xyz,104.18.23.148
