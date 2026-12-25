@@ -1,0 +1,1945 @@
+[
+	{
+		"id": "16242843061",
+		"tbs_sha256": "5ba58abf73864553e545f34bb37239fb4109e6d9b0ca976d30e4fd82c7021517",
+		"cert_sha256": "6f346dc42988e172378efa8b787e452a4d2a2fb92c9e37082ee5a5f0641e2209",
+		"dns_names": [
+			"*.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "c730f9efc81ac48b009f6bc2571bd83634eaf775680d0843233b8d662d801b22",
+		"issuer": {
+			"friendly_name": "Amazon Trust Services",
+			"pubkey_sha256": "1bd2cd340aa5f3dede818b1a6dab219335024c4264581ce0a04b64f17ffaefc7",
+			"name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04"
+		},
+		"not_before": "2026-08-02T00:00:00Z",
+		"not_after": "2027-02-15T23:59:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "16242881115",
+		"tbs_sha256": "55b421bab048313b033a833b5ffbd6a771de8e6a77e9096f81f5b2ea6c00a2da",
+		"cert_sha256": "5acb98c8273dd61eec7bcf7f27a56ba68c9414ae800f6a1588a57a14fc35599a",
+		"dns_names": [
+			"*.api.garden.finance",
+			"*.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "1ace7a9188150b8914ff93418dc89e814be3e66c597bf94650b1563d39253e38",
+		"issuer": {
+			"friendly_name": "Amazon Trust Services",
+			"pubkey_sha256": "1bd2cd340aa5f3dede818b1a6dab219335024c4264581ce0a04b64f17ffaefc7",
+			"name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04"
+		},
+		"not_before": "2026-08-02T00:00:00Z",
+		"not_after": "2027-02-15T23:59:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17449215736",
+		"tbs_sha256": "3e299f802274d2bb07391dc90a864e52b945ffbd0906f36eca8c6606d885b765",
+		"cert_sha256": "8699a488290d3d9aefc7b14dc8fdbd2bbda161e14e62924adcc35352abb6de90",
+		"dns_names": [
+			"ghost.garden.finance"
+		],
+		"pubkey_sha256": "9cb60b25c6d45ba1e6e22d9f684b913f3ba9c11ba5de7d3cdd726185e3e073d2",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-09-27T19:59:19Z",
+		"not_after": "2026-12-26T20:59:16Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17449222389",
+		"tbs_sha256": "9797a1289f34512d38ade8c094e4c5cb933bb14eae169eca02f7aeea6c0f138e",
+		"cert_sha256": "acf88c7c2cd390a8fdede9cf53b7f492895b17df33be676fc6e64dc5ce7e7fbb",
+		"dns_names": [
+			"ghost.garden.finance"
+		],
+		"pubkey_sha256": "a6b57f844463c7298ea56b6627339f3fdf40ca574fb5fab757293d6b262c195d",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-09-27T19:59:10Z",
+		"not_after": "2026-12-26T20:57:04Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17458922402",
+		"tbs_sha256": "cc6a1506495a7fde1ee566c4b1a94c6b24426feb630d46475f611ea74c69af86",
+		"cert_sha256": "3ba0451cb453a41d1a2ec022e4b4c1c02db0377364a223a924976a990fe46820",
+		"dns_names": [
+			"garden.finance",
+			"testnet.api.garden.finance"
+		],
+		"pubkey_sha256": "e879846ae73b5a31427024df8609d8f0baee847ba8f771e93652abdd359fda14",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-09-28T08:29:30Z",
+		"not_after": "2026-12-27T09:27:06Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17458963565",
+		"tbs_sha256": "357f43753ae19c9ddae3f92b520f8f037cf785071c34b39deef92f210a0a0da1",
+		"cert_sha256": "47520e51c62735dd3d5a655501dd05565e2c0a620621efc7dedd95fc5bedeca9",
+		"dns_names": [
+			"garden.finance",
+			"testnet.api.garden.finance"
+		],
+		"pubkey_sha256": "179e4833a06634f38d48754f3c2a591b6daac94eb55a62e96831835df02ea496",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-09-28T08:29:38Z",
+		"not_after": "2026-12-27T09:29:36Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17494190280",
+		"tbs_sha256": "6dc3789d6756c1243ded40181e15101f6a6650238af7829371f1430d9329f00e",
+		"cert_sha256": "95a962e8590ad566fcac61395312e4efd27b99e4f767e708e7718ee035abdc51",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "84dd18b8898d4caad0dcecb6ccf1a19a9870ddb3d637f3ec3b3957a17cb03028",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-09-30T04:45:38Z",
+		"not_after": "2026-12-29T05:43:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17494191212",
+		"tbs_sha256": "d464057bba0f3115888d442ef91c2189e423eee656addb2a192e86118213fa5f",
+		"cert_sha256": "f870fc6bd90ca90b71d42f1e87537a8c29e73cd7e6a5c1673711521288c8d25f",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "e34cb0ab990c855ba252c15a6f22980c1f17fb16f81213eb752d7b3ab00e9acc",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-09-30T04:45:49Z",
+		"not_after": "2026-12-29T05:45:44Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17496723004",
+		"tbs_sha256": "82382324edd175a7c33068dd92d0943da57aa72e30d9d98a6ffecb706bdd9985",
+		"cert_sha256": "ed5eec3360e2a96039845ccea3916abc1dd9cdae247482dfe2f27b76bfc5624b",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "6cc771f48526a84439ccf75b4d712ef3e659699a42e40b8808c44fbd3efe1e79",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-09-30T07:45:30Z",
+		"not_after": "2026-12-29T08:45:27Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17496739433",
+		"tbs_sha256": "82e05bf141956df6872b8c517dbc8b4812485ef7fb0e376b6d0dc5266cb39ddd",
+		"cert_sha256": "01a11c80e31047b02ead87df0954db7f3a8872b8907da9abfa45f58453e70d85",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "cd5f549adb8403ba6063ba53a551776df181e28649e2376096075ec08fcf3372",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-09-30T07:45:40Z",
+		"not_after": "2026-12-29T08:45:36Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17499339520",
+		"tbs_sha256": "8a03b5f9c2493784ebe184374c8b52d17366e8551c28bc5c933ef0f66e97aa8b",
+		"cert_sha256": "a3083e617d7be1090526f2cbe40eeecfbc61bc7c5f5920cbdbeeb867e2bd6d8e",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "1ef0491b389930381edab81651ffdfc73b796feac7c7d1b19366195a91fbd4d5",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-09-30T10:44:39Z",
+		"not_after": "2026-12-29T11:43:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17499362614",
+		"tbs_sha256": "3dafa8ecce2d9d814730f16e54dece6a37dc2a34eb7de339a1233f5afd99e0ec",
+		"cert_sha256": "906d8db232523ff7ec6f89005bc27ad70ff890544a7e4b6eeb59f9024b3fb80c",
+		"dns_names": [
+			"mainnet.garden.finance"
+		],
+		"pubkey_sha256": "3d8bf7a8f2d342aecf9eb7a91f37faacd7672aa157f409ac9581c2319424edbe",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-09-30T10:44:55Z",
+		"not_after": "2026-12-29T11:44:45Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564522361",
+		"tbs_sha256": "5f6271f779b5f3e1b7d04508de1a112ffdd69a3a3f38a9c578fabac380905d74",
+		"cert_sha256": "67e325184634b4d005d885053a9ebd8feb827c5de280185b2786d48e19f7bc15",
+		"dns_names": [
+			"erpc.garden.finance"
+		],
+		"pubkey_sha256": "1a5554aed0117b65dd7c232324190723b540c854fc7db2efb98ad2be7f4d50d9",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T16:48:26Z",
+		"not_after": "2027-01-01T17:47:09Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564528382",
+		"tbs_sha256": "6c8d3c5d445a5fb488a932c9dd82236a8bd1fc252699f572819fba9da74a7164",
+		"cert_sha256": "30a55063124f6b20213d1b12f5ef0338f536475b289f18b86977a383490f965f",
+		"dns_names": [
+			"erpc.garden.finance"
+		],
+		"pubkey_sha256": "8e712e1941afc9113d213ad0574332eb4b3c40c9e7f924ad10565c948a8bbbcc",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T16:48:38Z",
+		"not_after": "2027-01-01T17:48:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564911707",
+		"tbs_sha256": "ddcdb87c470ffc5cc75fbce0654104e79fa4a945aeeea98202ab83394f2c0a83",
+		"cert_sha256": "5fbc8ccad3f73bc17abd564461678940d163b302f4c16de99eb1d62485ec1410",
+		"dns_names": [
+			"*.alpha-fe.garden.finance",
+			"alpha-fe.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "51a49a93b9f635cd6c1c628fa2bbe26a8bec48847c474cc8506f667787383b50",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T17:16:49Z",
+		"not_after": "2027-01-01T18:15:28Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564917275",
+		"tbs_sha256": "205e11c5580d5d43d3d3c9b53a7c51ddb09a48a4102647571e41d941cf5ca0aa",
+		"cert_sha256": "d2255aae453d2459f7be59d3484c6fc43c2bcf4cbf19e73847d92402974d3a72",
+		"dns_names": [
+			"*.alpha-fe.garden.finance",
+			"alpha-fe.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "4a9f6205583558e1135599c153b81fc1916c6ea09206ce67e75919263cb17367",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T17:17:14Z",
+		"not_after": "2027-01-01T18:16:56Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564926472",
+		"tbs_sha256": "13f1ea8ca4cc3296200f0349298d86ab1b79adc3aadbc9340775ad3f8a3b60e3",
+		"cert_sha256": "0d9beba298ae261091e0ab26b047fe711c0231ddeae4021fd53c372ce7774676",
+		"dns_names": [
+			"solver-agg.garden.finance"
+		],
+		"pubkey_sha256": "05312329e32d99c3f20a209f210e9b04b443c7f1bbba2b20fec4be1ab955df4f",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T17:18:08Z",
+		"not_after": "2027-01-01T18:15:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17564928412",
+		"tbs_sha256": "726559d93f7d203687eda7e640df096c8f632b0d7e10c518db0ab00f2a1c4612",
+		"cert_sha256": "6d988aa98be717de218c48ab4ef03490557c05eadd9523b75934988bb8afb1c8",
+		"dns_names": [
+			"solver-agg.garden.finance"
+		],
+		"pubkey_sha256": "b0f763682a2721f1032ddca4b5595c19bbff0111dc7f7155c7f0b6a8974ec64a",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T17:18:20Z",
+		"not_after": "2027-01-01T18:18:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17565079446",
+		"tbs_sha256": "0ce3372ac014ec3acbad19943da39925e1397ea25ddae08eb554f1d532a065bc",
+		"cert_sha256": "cce30b65a84742923f740e451deecc618801095dc7c3070d0b8f580cd05bce2f",
+		"dns_names": [
+			"alpha.garden.finance"
+		],
+		"pubkey_sha256": "5ce546e896556d39158685090e9c8cb567efdbdd835a17a2c0509f0e481d3f4d",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T17:28:06Z",
+		"not_after": "2027-01-01T18:25:47Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17565082019",
+		"tbs_sha256": "4909827fe804ce7c75131d77e3290dfada6fc1c2a49622ccac3eba0c898066b2",
+		"cert_sha256": "9b36ee481a06f001e80d888e96ecf2bbb164b48f2568b6fbe8a10aad3d289552",
+		"dns_names": [
+			"alpha.garden.finance"
+		],
+		"pubkey_sha256": "9dd5693a6ffee1a2584833453e4165a37f9fada878873d6c4f79d4a8f0f65d54",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T17:28:18Z",
+		"not_after": "2027-01-01T18:28:12Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17566496185",
+		"tbs_sha256": "7a4a2a2e7cc83634ca2a8121a07edce1bdacd220d5e224b5ca4c662e0141d243",
+		"cert_sha256": "6be55dcdca87453a75298a95fa5a19a8c3773598cdfcddf9c7232c4463837d3d",
+		"dns_names": [
+			"*.alpha-fe.garden.finance",
+			"alpha-fe.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "2f4a70df0526134e7582b199264da87c09ee77731cbd9a390d7b93a6e9c8932b",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T19:26:09Z",
+		"not_after": "2027-01-01T20:25:51Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17566508722",
+		"tbs_sha256": "fef70efc12c4d81c698dbcc45c3511438d2e8ab35bdab472ed9372513b9a8038",
+		"cert_sha256": "9afca02868d1db6d34f7ee2b4b905faf85e61bc45c94111c2d4e485dd515aa70",
+		"dns_names": [
+			"*.alpha-fe.garden.finance",
+			"alpha-fe.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "34d38f519204f4ec5b52c0a797ced2a55a96eec581b1484c734ef48239b5e524",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T19:26:40Z",
+		"not_after": "2027-01-01T20:26:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17566812777",
+		"tbs_sha256": "2964e94eda8c8868e9f88fad6720ed68176b33de3004bd526a6dba159f03c9a0",
+		"cert_sha256": "7ffdc5295a49b13ccfbb8e819cfbe06caa54b3a6f760520e4c67a8f14834c23f",
+		"dns_names": [
+			"alpha-fe.garden.finance"
+		],
+		"pubkey_sha256": "05bd46b4a269ff6f40bdf629ddc30c56a7c9f3a74a0f069ef350b20c61b8ba38",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T19:53:16Z",
+		"not_after": "2027-01-01T20:53:06Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17566817886",
+		"tbs_sha256": "768be4b706d23cf99ede1dce381ae4522e287240947f15e380a23721d6633187",
+		"cert_sha256": "b2c998d6e9f01483cf9ff9a2c25f70f9708e774288b2db9d58a2b24b758e337d",
+		"dns_names": [
+			"alpha-fe.garden.finance"
+		],
+		"pubkey_sha256": "6a1cf4c77b60ae539aca731b681c9b6bb421aab074da493bc815338ded94713a",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T19:53:27Z",
+		"not_after": "2027-01-01T20:53:22Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17567388027",
+		"tbs_sha256": "fa87d10ee95b6a36772778a4a9983eb7be71f8d5a16784ed746583db8cdba3f5",
+		"cert_sha256": "14d8a158516e6bb505416791961ded35ec1cceca5b38c33d6fb8e1aee0fc2d3e",
+		"dns_names": [
+			"alpha.garden.finance"
+		],
+		"pubkey_sha256": "e692bcb44053bf1ff4fc74d23e28bdc6a9f84f48ed49b6827c13c663296232bd",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-03T20:36:19Z",
+		"not_after": "2027-01-01T21:36:12Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17567390088",
+		"tbs_sha256": "5d157df7b26d273af4f8d90f503f27c31938902653e7e4e354d2dc084d235fac",
+		"cert_sha256": "72480309cb2a6056b5d79ff6e26c1b95fb562ff2f620718f175138fbabb0dce6",
+		"dns_names": [
+			"alpha.garden.finance"
+		],
+		"pubkey_sha256": "971a9bc75d766dda534d2f47a2ec88ca8fc386392a403c10cb1817f5f366a6dc",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-03T20:36:29Z",
+		"not_after": "2027-01-01T21:36:25Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17570680757",
+		"tbs_sha256": "0acfe4f1ad70d6cd4326e49ab80d20df4f32eb81ba99347bb6dc9ad0bc19eff6",
+		"cert_sha256": "12c48098874f9bf3e7ca210274638285687ce933da3b4a5e06d8ff88327b52ad",
+		"dns_names": [
+			"alpha-fe.garden.finance"
+		],
+		"pubkey_sha256": "9e3fb6f7b278bd5a1e54416cd070a92ab5859288dca27398d94e2766378622ab",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-04T00:51:05Z",
+		"not_after": "2027-01-02T01:50:57Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17570685660",
+		"tbs_sha256": "a798c3c200fb494735312647674d14f569afe9134c08cf8e3c26faf88d698df7",
+		"cert_sha256": "7e3749770350d0b363eb0ff2caf46c4786d7ea0726caa4f094433683aa875458",
+		"dns_names": [
+			"alpha-fe.garden.finance"
+		],
+		"pubkey_sha256": "9b5ca441c49eb9010fa16a7aca2ee15a4ff93e728f14c3c35610016555f45d02",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-04T00:51:14Z",
+		"not_after": "2027-01-02T01:51:12Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17575816390",
+		"tbs_sha256": "9678d71acc78417d220a43c97433645c419151866f6a0702b14df6972f776db8",
+		"cert_sha256": "0ba168b8d7ba889570c5f523c72f7449f1b162d7a94f4cccb04dca88b0ba67b4",
+		"dns_names": [
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "9948f779c9aadf546a872c717f97b7a3fc75e439aef990e0e73bcb1c0a7188ac",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-04T08:17:01Z",
+		"not_after": "2027-01-02T09:14:51Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17575819276",
+		"tbs_sha256": "1b096e0a570f42113fbab9ec8bcfa72cca31eaf8aa1282f6b64d17374b2f710f",
+		"cert_sha256": "c77e8e185edfbf94c242c23b493eb4ca2d52881de6a265a760870fedba9b0c80",
+		"dns_names": [
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "532b15aa7fd86a753c8f62d5cae425550e3e584e7dc2f8e261c00b3c228b3f71",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-04T08:17:10Z",
+		"not_after": "2027-01-02T09:17:07Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17575891206",
+		"tbs_sha256": "8478ff12e3f347c82a5baca3cc74969f726df54b16b1e0e5af6bb75ecad97576",
+		"cert_sha256": "afc2cd13746c357320ca1c7608c651e7e5729622ae8bb54551b8f3b22d3d94ef",
+		"dns_names": [
+			"*.testnet-portal.garden.finance",
+			"garden.finance",
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "80782266a2cf0749759d3ea775f94df02501251b3fc5fb222100d57b8d7a6f5b",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-04T08:21:55Z",
+		"not_after": "2027-01-02T09:19:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17575892231",
+		"tbs_sha256": "926290952ed4280798c02353fbf7a82aa0adcdf4ab5cabe33e86e835b3160019",
+		"cert_sha256": "78c0d78f7f79f74b68d3e6256eef2fa082954615121906e50f0ba3a349661f12",
+		"dns_names": [
+			"*.testnet-portal.garden.finance",
+			"garden.finance",
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "7f44d6868f356eedac7fa75c0f195e140f1d1bf06909ef1b50d299044edef028",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-04T08:22:07Z",
+		"not_after": "2027-01-02T09:22:03Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17576046125",
+		"tbs_sha256": "8847b2b2a0123829cc56e12e8bf99b8fe3e2dd12df1a2cbdc941bfae7f7aa640",
+		"cert_sha256": "56e3f9ac142e8086e6b88514a500e34e2c94d78536224d848fd8748acc824824",
+		"dns_names": [
+			"*.testnet-portal.garden.finance",
+			"garden.finance",
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "06f58f297d0339857c5935dfa76429029002380ebc1997c56fc690fb379c58fb",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-04T08:35:53Z",
+		"not_after": "2027-01-02T09:35:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17576058020",
+		"tbs_sha256": "9e818656c1b8e86c7e472eba0e4d5e3c3eb3d70be6a19a12c34a42516c3016b0",
+		"cert_sha256": "533ccfcd86f539a4ac1f76c2bf2712f055033e3cd6f39075c747c0ece0b81ebf",
+		"dns_names": [
+			"*.testnet-portal.garden.finance",
+			"garden.finance",
+			"testnet-portal.garden.finance"
+		],
+		"pubkey_sha256": "169da5a6ec3b6bfa9d46289e244ec804f67f6802d03610d91a45a0313adac019",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-04T08:36:19Z",
+		"not_after": "2027-01-02T09:36:00Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17590492350",
+		"tbs_sha256": "465d2ebf728647d79c31c8a19e81d906ac397703340788da8c7425cdf81115e0",
+		"cert_sha256": "5d4f8adc88d90dd611577a1f0ff5ee4c0f022377114a2127f61b6b75e308c4a4",
+		"dns_names": [
+			"testnet.garden.finance"
+		],
+		"pubkey_sha256": "86ec6c30dbe01dd7ee0f56d56f79c44b3298a441a46ce16f99a9542edd22b923",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-05T01:23:28Z",
+		"not_after": "2027-01-03T02:22:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17590498952",
+		"tbs_sha256": "46890d880143494a3986812dfc68cc5f5d7ce80e205cbac275a2b7544784c0e6",
+		"cert_sha256": "1a6f9df64fb1e282eeb713e1dfd3af46693238dec8064de7f0c217b5e907881e",
+		"dns_names": [
+			"testnet.garden.finance"
+		],
+		"pubkey_sha256": "1f71e1aafc8ebd85d0e021bd9dbf390d5d59990e439d3d8c4db7ee05eccd9051",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-05T01:23:38Z",
+		"not_after": "2027-01-03T02:23:34Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17591441124",
+		"tbs_sha256": "136e451d2eae8d659e7d585a70e02bf5c4e33b575677a97a594e71649783cbdc",
+		"cert_sha256": "8f1f0ab247a12f9f4c9697c4c1d77fbffd33b607b6409b3c585bf8621322bcb9",
+		"dns_names": [
+			"testnet.garden.finance"
+		],
+		"pubkey_sha256": "97cc3ccb1bc7cd4994393a3862856dc2306dc8b2eb740d3db6a0c27f5fef482e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-05T02:29:41Z",
+		"not_after": "2027-01-03T03:29:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17591443199",
+		"tbs_sha256": "483e77243be0147545e5b6699b4e34c948ee8ba41de16a621742dbd29efddbd0",
+		"cert_sha256": "d60c938b0cac8cbc0ea1addca6be8c04d67766280b65ea14c50d17d3f3113166",
+		"dns_names": [
+			"testnet.garden.finance"
+		],
+		"pubkey_sha256": "263dfff0f03b83256726819ae74ff66855d76b3eeae78f17c1ec8b90234bd1f6",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-05T02:29:51Z",
+		"not_after": "2027-01-03T03:29:47Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17601344529",
+		"tbs_sha256": "0448ed4c1f26829702238f6324fc932a8603a6ba2c1bcb23b93ef77f61392460",
+		"cert_sha256": "a16d94b1588845ed7025788f783f43aa1d55300410dea7f505b664969da5db69",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "5e5385c09b72974940d58e48ab4f4e3e0591bba655875ead34e63919d2cf1a25",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-05T14:12:48Z",
+		"not_after": "2027-01-03T15:11:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17601348223",
+		"tbs_sha256": "5f6c5a643632a1b267d3b6de6e01681ff0845cbea8be752a4848ece20ad88bd1",
+		"cert_sha256": "39d2e5f29144f3b138c45402670cc8bce9002eedd5c6d970d4babb56017850a5",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "c7f285e9a68addd2e37c9e5a6f43fb7763d2aef2a979751962f5beeb2cf07560",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-05T14:12:57Z",
+		"not_after": "2027-01-03T15:12:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17602669961",
+		"tbs_sha256": "89b784446aa440f3ad9d6f9bba2da70d4c70df77476ca272c869882a5aa89355",
+		"cert_sha256": "cc4c8ff4a5a8da94fc94c247c6c992069582d1e05fa6372d06f247ea53a41fbd",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "b3b6b4843ceb6c17f3dfab705ddbe3b01fece84597da4c75628f31e920cbf375",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-05T15:37:15Z",
+		"not_after": "2027-01-03T16:37:12Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17602671026",
+		"tbs_sha256": "d824766079d4426c49db65163bb30a2fbbdf5cfd7787df79935b363effbfba7f",
+		"cert_sha256": "e2e3cbcfe4698327f95e62908ea274908d5cd1988a0026681580085764eec58e",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "c40828e3d9daf5d1065e6b64b4a81ee560dd64c592a903ddc562954e35325537",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-05T15:37:06Z",
+		"not_after": "2027-01-03T16:35:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17605104628",
+		"tbs_sha256": "b29bb277d7b930c8d43e7927fe2a62c7c2f08fafa6b1062b3688010f96db9365",
+		"cert_sha256": "34f980e559f47aab692cb863823d74ec832f55c33423fd6340d125c73e50eb7b",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "374189af3fbaa770380c48490bc24267b4d31bebfb282cb2d3dc5807f5c078a5",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-05T18:26:47Z",
+		"not_after": "2027-01-03T19:26:40Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17605131802",
+		"tbs_sha256": "16208c8966caaf4a9c4735653464951c2837fb650e2768acf25659a1fea83a77",
+		"cert_sha256": "5647d5d2cd59583fbd5e0a3025bd186d9307b52916c19746a1cbcb09ee0185dc",
+		"dns_names": [
+			"app.garden.finance"
+		],
+		"pubkey_sha256": "78263ab1d3945a912e5ba4b89a19e3e22d11ee303d42887dc8b91f30bf82774e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-05T18:26:57Z",
+		"not_after": "2027-01-03T19:26:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17631034738",
+		"tbs_sha256": "77797cc1754024f9b81a2f59e64975e198253ecbd530d355f2e9084012721fea",
+		"cert_sha256": "9311c47d3b3d0fdb0c3312a79ec99105b39e78e3c0ea97568c45db8692c835ed",
+		"dns_names": [
+			"*.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "c7b99471d4e438aced485cf6f001f3ac7225cf13e6c514495e2e01a04d3bd357",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-07T00:39:26Z",
+		"not_after": "2027-01-05T00:39:25Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17631850043",
+		"tbs_sha256": "5409e8d69385375bdcd190f9ab671b34653f48fb49af473852898962ab8289ca",
+		"cert_sha256": "3d6aec3865e11c1dc8071f7a0c9a8c4dd14a6320a5a340f36a50413c5473445f",
+		"dns_names": [
+			"*.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "b398392b49a5444a833cf42a5ce17641e883c06b28d4ef9b3d8f7a8c71cbfa64",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-10-07T01:36:30Z",
+		"not_after": "2027-01-05T01:36:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17682425810",
+		"tbs_sha256": "cf5be6910be622a67e0f55765310855700d4d265aa265eb0bc91a9421118eb5e",
+		"cert_sha256": "76830aaafcf4665af5004d6ffe63cf1dbefb7b491ebac64a591386e6474cbd10",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "c6b572e712e6645a6f5e304051b421ac3600464023c0e8e8fb7c3c3af8751e2c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-09T10:32:21Z",
+		"not_after": "2027-01-07T10:32:20Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17682426926",
+		"tbs_sha256": "993325321cd11e35949e1c178e463536d75fa81176bc9beb2826664482f8b16f",
+		"cert_sha256": "9a86e77f9c0920a6cf9e8dd920e30614d8c54149f59efff7f3276dd0e5a4a944",
+		"dns_names": [
+			"www.garden.finance"
+		],
+		"pubkey_sha256": "5312aa0f607798fbfe134a211f33c7cb8cb53f54bc259729b8f2b5d95bc89020",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-09T10:32:31Z",
+		"not_after": "2027-01-07T10:32:30Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17765078922",
+		"tbs_sha256": "72cb0a0f018db2bc4dcedaa931bcc0dac848842b53f6dea205defad0ede74f82",
+		"cert_sha256": "42e8c17d8c21d6c995db3ce9e4ab106bd7a70b6bd974ac74e34b7f784d4dee22",
+		"dns_names": [
+			"0a931dc7.sni.cloudflaressl.com",
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "95f572cee7688aa4aea11fe411c35dd524690395ca987cd5c6b14c6915d24c14",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-13T16:25:15Z",
+		"not_after": "2027-01-11T17:24:07Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17765081295",
+		"tbs_sha256": "9033330262f9559e31b9f13443cdaf7c21af89665ca5dfb623789729c651b23b",
+		"cert_sha256": "c1b30eb334edfa19769ea123829e09e9ed4c0fd7a9bdbd5faf3ce6b40fc457fe",
+		"dns_names": [
+			"0a931dc7.sni.cloudflaressl.com",
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "b5b09a3fd2c052033d18c555a7f51f702e9b01c5e900b2283d4ad82d2b7aa843",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-13T16:25:28Z",
+		"not_after": "2027-01-11T17:25:21Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17772438519",
+		"tbs_sha256": "896c1e373a1f2e12d96ba7e09c3155ea9868242cbcbf8003e0db63179adc392a",
+		"cert_sha256": "349e7f76f57e7bcd94ca413197448d3740bb742dea6e54b166136061c38285a3",
+		"dns_names": [
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "e5d25178924048e698e51879eedad2e70ace325e9b92fac14a7eb98c57d2b241",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-14T01:34:39Z",
+		"not_after": "2027-01-12T02:32:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17772439714",
+		"tbs_sha256": "9e5585eb50a5e5a7f9cf919a60f462662780fdae14e74432667dd7c15e2169a8",
+		"cert_sha256": "3f7f7fb31e1de06f1370b295413857eab126c7c6c7b0904e945231db8efd9c4b",
+		"dns_names": [
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "6607e811222b63a589c72fdc16c6b0cca7ffcff42ed9165d4d154142365dfa1e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-14T01:34:47Z",
+		"not_after": "2027-01-12T02:34:46Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17773787195",
+		"tbs_sha256": "235ac7f69b5ce8540e1e38713152e5ac10fab9f46f0e117f587ab626455c0971",
+		"cert_sha256": "99039fa2ceb314f6e9e45494cb2bed5bf51f3a6a5156b16914ef9d1dcec7b686",
+		"dns_names": [
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "54a91493d7e9685d4016fe11e5f3d75d506dc6044ef4993db823d1b4a3e80c4e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-14T03:22:36Z",
+		"not_after": "2027-01-12T04:22:31Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17773788654",
+		"tbs_sha256": "40c2fe6828d176ded0a3775fa1d3371cf8c5e72cb0baf4f84c477b4ae9be6a39",
+		"cert_sha256": "9343dd1b10e4ec60ad5a1f3154f284177fa76f61b5906f634ab18b8dbccffa8e",
+		"dns_names": [
+			"assets.garden.finance"
+		],
+		"pubkey_sha256": "9b248cb902c85d2a221aba222a55a7a4be81a1816314e604921f2978241dbf8e",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-14T03:22:24Z",
+		"not_after": "2027-01-12T04:22:22Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17817936140",
+		"tbs_sha256": "cdad7b517fcf497ebf8926c5ca19318850a70bce3a4378ef99701eb72b5f12c6",
+		"cert_sha256": "f453f601437f080ea87cabd3d4631a76b0cc9479a80509f638d4460e59f883f9",
+		"dns_names": [
+			"gateway.garden.finance"
+		],
+		"pubkey_sha256": "1733ea446660f0be904a1f6d609e42950c160c21051414f8358ed51048dacb38",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-16T10:54:45Z",
+		"not_after": "2027-01-14T11:52:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17817937436",
+		"tbs_sha256": "d1dca74e9a14df99846c25e999495b13613e30a19c5c040a3031369e2781ab97",
+		"cert_sha256": "812e46a6fa7154f482cc01c7a02c4b34b1506d9cc11b5fb032cb5294c42b7f28",
+		"dns_names": [
+			"gateway.garden.finance"
+		],
+		"pubkey_sha256": "b7d66e8e3afdbda8a3e61b2f0f300a04bffb002bf524af8538f4b6c0fbc235bf",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-16T10:54:54Z",
+		"not_after": "2027-01-14T11:54:52Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17818340104",
+		"tbs_sha256": "d937285ec5e04af7f254f081b5716b1644e0fa523989cd32307c335345c23b25",
+		"cert_sha256": "e38c43522e6d808af102f55496ec51c7b7514273eec8dec2731f1c6f9affc414",
+		"dns_names": [
+			"api.garden.finance"
+		],
+		"pubkey_sha256": "cadb9a3a4a0e2c226b54e586d3d5498984d7735fc2364478945754dcd92d0318",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-16T11:23:08Z",
+		"not_after": "2027-01-14T12:19:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17818341452",
+		"tbs_sha256": "b7d3e71c9ecbf99f628d4f87c223b3ca05dd449eb6fe91d3db47f43b33b27623",
+		"cert_sha256": "e9acc046d3cde188421b79d7d1293f86e822284ae8e99e40241068e60736e342",
+		"dns_names": [
+			"api.garden.finance"
+		],
+		"pubkey_sha256": "7d96e4bac5311f40f3d90d746117a468afae7d740defedd9318adf3bae790542",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-16T11:23:17Z",
+		"not_after": "2027-01-14T12:23:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17818771412",
+		"tbs_sha256": "b20f312b71843196b0ca542a1d5e7e429319ef645e025d484a1aa9ea8da99606",
+		"cert_sha256": "e87b5288aeb0263c86380a35b857fc14e3a60ab27813fc0db821389b9b17687d",
+		"dns_names": [
+			"gateway.garden.finance"
+		],
+		"pubkey_sha256": "a6842299fc9232ab1a1b8cb42c288ad4f61e313e715168813b78c32d7889e725",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-16T11:52:55Z",
+		"not_after": "2027-01-14T12:52:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17818779819",
+		"tbs_sha256": "518281d3d6f6ac581df759c8d48c7656112269db11619b5a86409ffa8a35b3fe",
+		"cert_sha256": "5ae21271d6225f2b07d5f04c8018a4f1d2fbe6198575dc82b0a260090660bbca",
+		"dns_names": [
+			"gateway.garden.finance"
+		],
+		"pubkey_sha256": "447ae79f9727fc847e62644c5dd55e9259560575c10013cb5ff7e3d800f72b0a",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-16T11:53:04Z",
+		"not_after": "2027-01-14T12:53:02Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17819324314",
+		"tbs_sha256": "d839c846c952866c99cf59ef6e3b1ef004d48fa3765fefb1af0dba31e5b1d665",
+		"cert_sha256": "abdea9d4a5e815ff3975d7f6db2d0d0ccbd9ac6819ea7f3133c119039eaec870",
+		"dns_names": [
+			"api.garden.finance"
+		],
+		"pubkey_sha256": "5a7b7e57275e372feaa7fae1e868d51824650e6ad86c42f147132da53cac9338",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-16T12:31:28Z",
+		"not_after": "2027-01-14T13:31:26Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17819326055",
+		"tbs_sha256": "c09982c770438e624fc7a63042205bcc1d101a320b2b104edab1f0adeb10e797",
+		"cert_sha256": "099e4cc36b7f5f7844750f3483fab8efb3ebf943016b5957237e6596ba780dd5",
+		"dns_names": [
+			"api.garden.finance"
+		],
+		"pubkey_sha256": "b6f0a89c82506e4200150066a471943c77899a086dce94abb783850938d5fad5",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-16T12:31:42Z",
+		"not_after": "2027-01-14T13:31:35Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17840110607",
+		"tbs_sha256": "c78a8b9e902ac7a57dce0d8ee04ce92937ed5b8eb867bd3bf80599d5468ec673",
+		"cert_sha256": "e12c2770087bd822e5ec42255bbd9c85666aac36fddd39615b6490ff9135e15c",
+		"dns_names": [
+			"www.garden.finance"
+		],
+		"pubkey_sha256": "ad28fbff1268b462b94528cd9bc6ae61e85a542e4cf6f9d917d6edd0a4a3b5c5",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-17T18:38:30Z",
+		"not_after": "2027-01-15T18:38:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17840113665",
+		"tbs_sha256": "c949d9e5f307846321ccbff2cb604c7f7cc0a356457757c18137811d54ceb2fe",
+		"cert_sha256": "ca887ac11b10e669c3ce11ab646d025148fdc88705e20cea9b0ac14fc5f52c2b",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "4f240cfdf0bf079e6857b49991a7913990f9ba8b0e82d1c7ca546c9bdeed55bc",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-17T18:38:29Z",
+		"not_after": "2027-01-15T18:38:28Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17851904000",
+		"tbs_sha256": "9398572582dae54fa8c5ba463c6050d159d865d8e1c781c17c5140c0d9ce8a4a",
+		"cert_sha256": "0bd6e7ad20502065a82d537132ecf49d64c3cfe6d9462a4b4e304b8ad4cdbf9b",
+		"dns_names": [
+			"*.explorer.garden.finance",
+			"explorer.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "b638aca9385f5cfc05d83ea66d3f6f9f7f9004e01912a88ec5e93c41dfae9a64",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-18T12:40:13Z",
+		"not_after": "2027-01-16T13:38:56Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17851905107",
+		"tbs_sha256": "8ba40b78b2ff566888d43ef983e34c6baaa1339186d4a495cb5cf1de5f441b86",
+		"cert_sha256": "e2cebe2a1228b4dedb3431f33e7f84ab75792d2b3af1deabe538fb1cb4e64bca",
+		"dns_names": [
+			"*.explorer.garden.finance",
+			"explorer.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "6c16f684aa2456d94f6b3b6b11eb02eb04535eb4e91c7da3de63623664ccc2dd",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-18T12:40:23Z",
+		"not_after": "2027-01-16T13:40:20Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852104852",
+		"tbs_sha256": "9d40b597a7346009bca99ccebb1c80517afee5912b8c8219f1ccefdbbe5287e5",
+		"cert_sha256": "f8c86acd5faac3c7669249dfafdc2ddf672037e46a90f97f1329f6377c8224b7",
+		"dns_names": [
+			"*.explorer.garden.finance",
+			"explorer.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "76e0d0c4075bba683157a5c5e162d9d710f8b291be565f2d8f9ccd4b820ebc48",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-18T12:59:27Z",
+		"not_after": "2027-01-16T13:59:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852106198",
+		"tbs_sha256": "e455b6a12b330826a791ea256ed3f7ccb684c0425e3939e4c30b169a2a65d337",
+		"cert_sha256": "719e844a42030b2fd5817b40180b8b88cb4738f7068800559ff70fa616592595",
+		"dns_names": [
+			"*.explorer.garden.finance",
+			"explorer.garden.finance",
+			"garden.finance"
+		],
+		"pubkey_sha256": "f21d595c07861dc6c374ad0b93dfb68803434ad6c52a27173682dd2970b44a9f",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-18T12:59:38Z",
+		"not_after": "2027-01-16T13:59:33Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852467127",
+		"tbs_sha256": "8e79e33e8ad00fc18f7549dec1f43a17b1a7e0068a082422daf44001e928d9ed",
+		"cert_sha256": "66a7b70a44cfa5a20b15fd5861a9b7cb3cac57c09f14db38c105fca35ed7dbc6",
+		"dns_names": [
+			"explorer.garden.finance"
+		],
+		"pubkey_sha256": "6267628be9cc885c1fac2c6ecad3c6be5ac2b30fd16e3e8c6ccdb02212e265b7",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-18T13:33:07Z",
+		"not_after": "2027-01-16T14:33:05Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852468770",
+		"tbs_sha256": "3d2722d37b00fbd134b75070f7b66787d14a94152e220a4a4d0b1a30a979fd74",
+		"cert_sha256": "2d5661d10ad9cca9296fe5e7f62e6ee9605808b5066da75c919e1aeb69352878",
+		"dns_names": [
+			"explorer.garden.finance"
+		],
+		"pubkey_sha256": "bc474af773ef62243ed36c3d9755ec34a988aa7c39306beb9530efac26dbc4ce",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-18T13:33:19Z",
+		"not_after": "2027-01-16T14:33:13Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17853139208",
+		"tbs_sha256": "c9b0802a14e614eb6fd94ab012af6f99977911c6abef3546519dd6a85ecd3b2b",
+		"cert_sha256": "7dc4b33b7aecda0e29371ba055b2d0da7f903459a61ad0b1d40956afbe112587",
+		"dns_names": [
+			"explorer.garden.finance"
+		],
+		"pubkey_sha256": "5334382132a79ca89a0ebc6a1a89839d0c832b7c0a263129ee886112568565ba",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-18T14:36:31Z",
+		"not_after": "2027-01-16T15:36:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17853141770",
+		"tbs_sha256": "4eae7a968afa32de9cd972bb8195ac35558c9b8bba726d91e1e0f44091d26347",
+		"cert_sha256": "e8eb5b07d844eee08b6c0f407ac494675ac013944a9b267e0ef7e1103e5ee05a",
+		"dns_names": [
+			"explorer.garden.finance"
+		],
+		"pubkey_sha256": "149a7c7c3f5bd896dbf201bb389294c2cbb83232577fec011ced62017ae32592",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-18T14:36:39Z",
+		"not_after": "2027-01-16T15:36:38Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17853961046",
+		"tbs_sha256": "65663ca2c1c894aca55630cf000de28f5eaeae892ca63ce09688c1a460d34045",
+		"cert_sha256": "b429e2b5d5c965d628571a45a9e4894123151b2ba5a3e54473ca575050518170",
+		"dns_names": [
+			"balances.garden.finance"
+		],
+		"pubkey_sha256": "8ca30c1752a7ca629085babd7f21945211c74ce0918483cdf81507c1ec205922",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-18T15:44:51Z",
+		"not_after": "2027-01-16T15:44:50Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17853964537",
+		"tbs_sha256": "ade2bf90eb165cfbbe002ec870039fe6942409bfdcf6b26c4ea343e78fb3e22a",
+		"cert_sha256": "629d6b42b11fc61e6ea4b0a90158b1310f2ed149d5dfe5419575aed210096f09",
+		"dns_names": [
+			"email-provider.garden.finance"
+		],
+		"pubkey_sha256": "a0362bbb54ada8d7e09ff8648d92e948e89d7f24cca0d3bf1fe1ff33739ef536",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-18T15:44:45Z",
+		"not_after": "2027-01-16T15:44:44Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17868927439",
+		"tbs_sha256": "a97ced2cf21ffa50e40a68de96e927722c97292de80c1fc6a29d780c6ed6bb33",
+		"cert_sha256": "441ddc3e46442e7b83201c86c7711e760b70495885408d6e8c801b99bd2d63dc",
+		"dns_names": [
+			"cdn.garden.finance"
+		],
+		"pubkey_sha256": "c312bcc4d4d9cf5605470bad77db74764d0afa7a6c94a5e95aa94cfe86be0df9",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-19T12:32:44Z",
+		"not_after": "2027-01-17T13:30:37Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17868928689",
+		"tbs_sha256": "3fe550cac1cd556a567559e02f27462e7c7dfcbbcc51baf552720eb9c9163d99",
+		"cert_sha256": "81d1ce00468e9232118cc610997719c20a8f4bf1644416aa8632d8208e31af44",
+		"dns_names": [
+			"cdn.garden.finance"
+		],
+		"pubkey_sha256": "a05d02c4c3eaeaeb74f76f3c7f0482f1b7a4cc0b1983428dcb15c09eeee74008",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-19T12:32:52Z",
+		"not_after": "2027-01-17T13:32:51Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17869722802",
+		"tbs_sha256": "e1dc7b6fe69a304e5b7b94f41e283f801abb8289f8d543d8eb4378b3fe5a3f68",
+		"cert_sha256": "c5d1353446ee2c3d2d52a7ce6e0318a2fd54b9a7adc9753c0f1392be3f3c834b",
+		"dns_names": [
+			"1d78d0ef.sni.cloudflaressl.com",
+			"cdn.garden.finance"
+		],
+		"pubkey_sha256": "abc10d6fe03830e17f85d780a83718c0a7568b44f244824f265570ac743ffd90",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-19T13:34:15Z",
+		"not_after": "2027-01-17T14:33:09Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17869727341",
+		"tbs_sha256": "26769759bd58019e55b48afeee474041017a880686dd76d5f62dcaa4ece8a336",
+		"cert_sha256": "fcacc09df5b59bdfd41c8bae6c58ffb85f2558701bc74c93ab75b3b1b98819c2",
+		"dns_names": [
+			"1d78d0ef.sni.cloudflaressl.com",
+			"cdn.garden.finance"
+		],
+		"pubkey_sha256": "095248ad7d472d39fb08e297e4c699a0e8fb34fb0fd8ea31761028c4ebc45a99",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-19T13:34:24Z",
+		"not_after": "2027-01-17T14:34:22Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17906951481",
+		"tbs_sha256": "a5d70a15e8cec7dc7079e55f3a7d110db6be9077edfef78012bb5fa87cd0a974",
+		"cert_sha256": "a7ea60312439a1211c94a911a5ba2b507b6e93c2424071e3da602f4d3dfbf7da",
+		"dns_names": [
+			"*.staging-portal.garden.finance",
+			"garden.finance",
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "096b974619aa0155b9c3ae6fcc6bd470157aba8c2f044793ab0f3bb7953c9a5f",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-21T14:04:59Z",
+		"not_after": "2027-01-19T15:02:43Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17906953663",
+		"tbs_sha256": "436e1e7162eec009212f09cce16aa75460c69dd0be36447880fe702c8d1a42f8",
+		"cert_sha256": "695a0e720c035e70eca573917ced011dce7f243cc370949c9a12e93602f08082",
+		"dns_names": [
+			"*.staging-portal.garden.finance",
+			"garden.finance",
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "ea0f0e678d46105e5da6bd6fc60110151877a47705871230b0c0bf6311f8961f",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-21T14:05:11Z",
+		"not_after": "2027-01-19T15:05:06Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17907126378",
+		"tbs_sha256": "d3a2ea30dc1c39bc15ade5da7cea50394375edcc60334111f19d02caa1c5e4d4",
+		"cert_sha256": "0cd565b2e69df75605b625b7b31722c2e5e67bec6ac7d5147ede266ac7812532",
+		"dns_names": [
+			"*.staging-portal.garden.finance",
+			"garden.finance",
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "717130ccf5ae4271b1e971f77280b8adf359de85a32d6f84da5ab6b0e35d2741",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-21T14:18:53Z",
+		"not_after": "2027-01-19T15:18:50Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17907127568",
+		"tbs_sha256": "8ecd646eff9777d3a58c61208f72bf0ea5a77144a1636becb320f7d675f1e636",
+		"cert_sha256": "6b397a2deecfc2bcdc9b31c43193b5a036db4b494d50c1b1935da976e745a96d",
+		"dns_names": [
+			"*.staging-portal.garden.finance",
+			"garden.finance",
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "700d13a5a878501bdebb4e777de1d4e73ab7c8df65fe5d7d51755002f9e53501",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-21T14:19:03Z",
+		"not_after": "2027-01-19T15:19:00Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17921750423",
+		"tbs_sha256": "422180ce28408ad0f6228418eb1d11378e2096857fb597c81bdc4c2d6f86a2eb",
+		"cert_sha256": "f190ec144290d507109564fe3117e2359524e8f6a399045e64b8875f7c732ec5",
+		"dns_names": [
+			"www.garden.finance"
+		],
+		"pubkey_sha256": "a8364932e956d9377436ceee8eaba02a6294b35c0e798691c4084f4eece62e2b",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-22T09:44:24Z",
+		"not_after": "2027-01-20T10:42:18Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17921756652",
+		"tbs_sha256": "51d146634890f4cdfa81632713414501073c45156b0783ab92f7a6b0e61fc1ef",
+		"cert_sha256": "447fd3cb2839837eaa319eec693261163427d64a3732ba3c8431b805ff0a28f2",
+		"dns_names": [
+			"www.garden.finance"
+		],
+		"pubkey_sha256": "1cc4245abb1e198894cc796db6bba66537c56f121639bb3b1d8e318b7487beec",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-22T09:44:32Z",
+		"not_after": "2027-01-20T10:44:30Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17921868936",
+		"tbs_sha256": "0d0e1cd4307d3adbecdeda30d6b926992280417ab09c4b7468370ce67a76d362",
+		"cert_sha256": "150a8d911ea62f5486d6041e31164f41a0421fffedd3c35dce355a795194e554",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "fd4b67c75e9e833282595f82b48a083db7e6bd663fdaec38b25a20b3cc24a193",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-22T09:53:01Z",
+		"not_after": "2027-01-20T10:52:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17921880474",
+		"tbs_sha256": "192b1b75f6f9fff4c17c1eb2cbfcd4158b6807091257df84ba45c31b9a8016a2",
+		"cert_sha256": "4b459d04d04ecb4c884c48c75fa3bf5505ef3ea2dbd184158fb17fc9f530067e",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "ef341800432690a8f67c6637d9fcfb1996c5e32aac6c3afb3b7ab81ac9a7e3f3",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-22T09:53:11Z",
+		"not_after": "2027-01-20T10:53:08Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17922094961",
+		"tbs_sha256": "760c33b297126c64634b36fe724e4ca04c7b472898ed7fdbcbadf197fcdfa70a",
+		"cert_sha256": "b3210e6bbdbf6f071c28760d99904be37a8b5e246fd6ddb9da60bf664859e6bc",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "6df71288ffe28b62576d91bc94618797528f740d6d699dc63f8136e2345c6407",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-22T10:10:54Z",
+		"not_after": "2027-01-20T11:10:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17922096170",
+		"tbs_sha256": "3345853e77c4de47b7f00e37fa3495c24e4842c27a9f5ce9ca8c686cdbe8a091",
+		"cert_sha256": "bd3c534ba6868082712e7150da0e4f830afa182851fe737262d9cd61102c7f00",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "8e2701aecf90b441279391d2963c1f1bcd47cf26cd75145c48b102ee7f13c4d6",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-22T10:11:02Z",
+		"not_after": "2027-01-20T11:11:01Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17925432670",
+		"tbs_sha256": "fbd2a562d20f3c8023cfd64b4448f6fed82989ebf84348cbd6598f7325874d1b",
+		"cert_sha256": "9efbbbd877978089446f27907cecd09aec1900ea20a6e043234f7e989a58d89a",
+		"dns_names": [
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "4894880d70a15373ab2ab78fc924335eb68033d0f4f5fe00ad6b138e78eee455",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-22T14:18:02Z",
+		"not_after": "2027-01-20T15:17:56Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17925433964",
+		"tbs_sha256": "c026ed9afcc9a186b68853ec87020413abbbd0283465a5c6cfd89fea00f0ccd1",
+		"cert_sha256": "b1b2773905602f56cdabc0f06264cea4bb4ab2feb9be78bc5411e66364faf816",
+		"dns_names": [
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "85d42c405e0670d460941167cfd05526d77bacd72e8a4e7b3b1ef0e651a20a87",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-22T14:17:48Z",
+		"not_after": "2027-01-20T15:17:46Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17929391678",
+		"tbs_sha256": "b2291f45545268a7dee687f7332ebfcf6fbfc353de294ed5c81495ee4444bf48",
+		"cert_sha256": "3a08e5db299dfaa82ed5f6b01ab2546d93aef0b6718de12b745bbeca11b562e9",
+		"dns_names": [
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "2e0430b63ae4f1b5a37922d283d156babd2e8594ae00cd7ae078f1f33106911b",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-22T19:20:57Z",
+		"not_after": "2027-01-20T20:20:55Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17929393527",
+		"tbs_sha256": "e0ebe968e3ef0b7f0a95d2cae8a70d87380c7ee7c56fd9a3adc99da9af2ab725",
+		"cert_sha256": "707eceb3f5c9c04cfe4bfc1d6f491fa5a3f58ba23bf5fd39c3d78935762ca0be",
+		"dns_names": [
+			"staging-portal.garden.finance"
+		],
+		"pubkey_sha256": "13cd05f4ab6e0de31113758676796d7208321019dc09dee5b468e2a9b52b8128",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-22T19:21:09Z",
+		"not_after": "2027-01-20T20:21:05Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17931111843",
+		"tbs_sha256": "8697295ba64ccaea8297a1801efeab994ad13e8755d9fd8d76525568adb346c0",
+		"cert_sha256": "b527a1a96d76562fa013fcce080ecf80fdf8b4c9662c2fe5841520c3957110fc",
+		"dns_names": [
+			"garden.finance"
+		],
+		"pubkey_sha256": "373ba1b2c09488158f687b6341d7766c42997cff246deae424b7648b16258840",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-22T21:44:39Z",
+		"not_after": "2027-01-20T21:44:38Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17976415773",
+		"tbs_sha256": "5ed659e8bf5ee4abb1ea0220451f6ff0933245c9e63ff5bf5874feb58133809e",
+		"cert_sha256": "619e85c16b6a9e6e30e0fb88e7c604a1854a2af9e61f9483cd1cfcf0a9049158",
+		"dns_names": [
+			"telemetry.garden.finance"
+		],
+		"pubkey_sha256": "989eed4f2d83a0070ffda86c94fbdeed1f233870c94ba6a4755dc1329162f306",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-25T10:37:36Z",
+		"not_after": "2027-01-23T11:36:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17976417709",
+		"tbs_sha256": "f580be73f457956407c7522eaac11793fe8654678dc62594c046450fda53fc2c",
+		"cert_sha256": "90a2359ce7829494be26bffd776de37816fec662aabb22a2461562402795022b",
+		"dns_names": [
+			"telemetry.garden.finance"
+		],
+		"pubkey_sha256": "7c5618e6d612f6f0fc531bafc0e65abaa0a4a069ddd0fa87df665b465fda2c97",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-25T10:37:44Z",
+		"not_after": "2027-01-23T11:37:43Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17978291518",
+		"tbs_sha256": "34824501943af75b02ae206b13dcc57e9abf621ef88e566d55c3242abc6b4718",
+		"cert_sha256": "146863cb470be512d2861c66e5da867aefebfdfad70bb4bfab88292fb80733b6",
+		"dns_names": [
+			"telemetry.garden.finance"
+		],
+		"pubkey_sha256": "36a2f0dada9c285c6df76ad888ca31e417071e6b11af4a31c3f8baca7ffab2b1",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-25T13:03:24Z",
+		"not_after": "2027-01-23T14:01:15Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17978293160",
+		"tbs_sha256": "19f61c04d40b489c3512f61231ffc02cefca759e65fe868b3266491dae38b6a5",
+		"cert_sha256": "2926aa89614e1c7a7eea6b82cc250b08e11730f42d4193f784122591795dfe06",
+		"dns_names": [
+			"telemetry.garden.finance"
+		],
+		"pubkey_sha256": "cf106267aa05b424ee6528b94da94e88a84064e0cdd278712383885befa1d8b1",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-25T13:03:32Z",
+		"not_after": "2027-01-23T14:03:31Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17978844930",
+		"tbs_sha256": "a2437e5fb0705a6421cb59dc9b269da778eaa74e50db3152cc5bdfc27d5be30d",
+		"cert_sha256": "7424d32d82069a121d05397f23688a8bf3fba7e89b33693daa20f7566d055fd4",
+		"dns_names": [
+			"kanshi.garden.finance"
+		],
+		"pubkey_sha256": "e7f58df9fb56bcdc582d7d0ed53771ae0b48a4c791679a49e17952444c9aab1c",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-25T13:45:33Z",
+		"not_after": "2027-01-23T14:43:26Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17978849673",
+		"tbs_sha256": "5bfea57737d5fb4962905ae7497f56b5b77d7bdceb354e671b2de77e1373ba74",
+		"cert_sha256": "b078bbec359ddcaea8e2eebe38e0f2c5c7e16ffd086aad37cad4bdf1a20095cb",
+		"dns_names": [
+			"kanshi.garden.finance"
+		],
+		"pubkey_sha256": "1e0bc8d10fbbf549d9e097958b1acdbc83f6c7650759d1b0111b3a54c4e38bfb",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-25T13:45:41Z",
+		"not_after": "2027-01-23T14:45:40Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17980202634",
+		"tbs_sha256": "119afa8f8f5d160abba58df603f127901e47a7d5969e79b8cd9e994130bc118c",
+		"cert_sha256": "cc46f7a2d3fa441770567fd307e4c49495aff241368956d204f5d3347abf17d6",
+		"dns_names": [
+			"telemetry.garden.finance"
+		],
+		"pubkey_sha256": "fbc5c2bee22e755433755f3ac9317999330e0c6610a0c21ba506323b502f4787",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "c83bbda20db9e4d3791847fe0706bdad3aea150d04c9d674af514287d4dd016e",
+			"name": "C=US, O=Google Trust Services, CN=WR1"
+		},
+		"not_before": "2026-10-25T15:28:31Z",
+		"not_after": "2027-01-23T16:28:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]
