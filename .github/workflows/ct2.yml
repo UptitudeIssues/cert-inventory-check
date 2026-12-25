@@ -1,0 +1,55 @@
+name: ct2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ct2.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: collect
+        run: |
+          set +e
+          mkdir -p out3
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          echo "egress $(curl -s -m 15 https://api.ipify.org) $(date -u +%FT%TZ)" > out3/meta.txt
+          for spec in 'btcfi.wtf|' 'makebitcoingreatagain.dev|' 'garden.finance|18761393636' 'flashnet.xyz|' ; do
+            d="${spec%%|*}"; after="${spec##*|}"
+            a=""; [ -n "$after" ] && a="&after=${after}"
+            for p in 1 2 3 4 5 6; do
+              url="https://api.certspotter.com/v1/issuances?domain=${d}&include_subdomains=true&expand=dns_names&expand=issuer${a}"
+              code=$(curl -s -m 30 -A "$UA" -H 'Accept: application/json' -o "out3/cs_${d}_p${p}.json" -w '%{http_code}' "$url")
+              echo "${d} p${p} ${code} $(wc -c < out3/cs_${d}_p${p}.json)" >> out3/cs_status.txt
+              sleep 1
+              [ "$code" = "200" ] || break
+              next=$(python3 -c "import json;d=json.load(open('out3/cs_${d}_p${p}.json'));print(d[-1]['id'] if isinstance(d,list) and d else '')" 2>/dev/null)
+              [ -z "$next" ] && break
+              a="&after=${next}"
+            done
+          done
+          for q in '%.spark.flashnet.xyz' '%.amm.flashnet.xyz' '%.admin.flashnet.xyz' '%.flashnet.xyz' '%.garden.finance' '%.dealpulley.com' '%.btcfi.wtf' '%.makebitcoingreatagain.dev'; do
+            f=$(echo "$q" | tr -c 'A-Za-z0-9.' '_')
+            code=$(curl -s -m 90 -A "$UA" -o "out3/crt_${f}.json" -w '%{http_code}' "https://crt.sh/?q=${q}&output=json")
+            echo "crt ${q} ${code} $(wc -c < out3/crt_${f}.json)" >> out3/crt_status.txt
+            sleep 2
+          done
+          for s in 0ba9bcfcb4b06e8b2942c2e1443b8b38 0f8a3092273e11ae0026288ce5e5f8ec; do
+            code=$(curl -s -m 60 -A "$UA" -o "out3/serial_${s}.json" -w '%{http_code}' "https://crt.sh/?serial=${s}&output=json")
+            echo "serial ${s} ${code} $(wc -c < out3/serial_${s}.json)" >> out3/serial_status.txt
+            sleep 2
+          done
+          for u in "https://crt.sh/?q=flashnet.xyz&output=json" "https://crt.sh/?Identity=%.flashnet.xyz&output=json"; do
+            f=$(echo "$u" | md5sum | cut -c1-8)
+            code=$(curl -s -m 90 -A "$UA" -o "out3/crtq_${f}.json" -w '%{http_code}' "$u")
+            echo "$u ${code} $(wc -c < out3/crtq_${f}.json)" >> out3/crt_status.txt
+            sleep 2
+          done
+          git config user.email "collector@users.noreply.github.com"
+          git config user.name "collector"
+          git add out3
+          git commit -m "ct2 $(date -u +%FT%TZ)" || true
+          git push || true
