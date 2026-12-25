@@ -1,0 +1,57 @@
+name: final-probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/final.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: collect
+        run: |
+          set +e
+          mkdir -p out4
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          echo "egress $(curl -s -m 15 https://api.ipify.org) $(date -u +%FT%TZ)" > out4/meta.txt
+          for spec in '95.217.107.25|kong-admin.mainnet.btcfi.wtf' '95.217.107.25|api.mainnet.btcfi.wtf' '95.217.107.25|kong-admin-api.mainnet.btcfi.wtf' '95.217.120.163|api.testnet.btcfi.wtf' '95.217.120.163|kong-admin.testnet.btcfi.wtf' '65.109.18.60|order-credentials-mainnet.prod.btcfi.wtf' '65.109.18.60|solver-orders-mainnet.prod.btcfi.wtf' '65.109.18.60|staking-distributor-mainnet.prod.btcfi.wtf' '65.109.18.60|api.testnet.prod.btcfi.wtf' '162.55.81.185|apisix-dashboard.staging.btcfi.wtf' '162.55.81.185|vault.staging.btcfi.wtf' '162.55.81.185|infisical.staging.btcfi.wtf' '162.55.81.185|erpc.staging.btcfi.wtf'; do
+            ip="${spec%%|*}"; host="${spec##*|}"
+            for path in '/' '/health' '/v1/ping'; do
+              code=$(curl -skS -m 10 --resolve "${host}:443:${ip}" -A "$UA" -o /tmp/b.out -w '%{http_code} %{size_download} %{time_connect}' "https://${host}${path}" 2>/tmp/e.out)
+              echo "${host} ${ip} ${path} => ${code} | $(head -c 120 /tmp/b.out | tr '\n' ' ') | err=$(head -c 60 /tmp/e.out)" >> out4/probe_ip.txt
+            done
+          done
+          for p in 8001 8002 8443 80 443; do
+            for ip in 95.217.107.25 95.217.120.163 65.109.18.60; do
+              code=$(curl -sS -m 8 -o /tmp/b.out -w '%{http_code} %{size_download} %{time_connect}' "http://${ip}:${p}/" 2>/tmp/e.out)
+              echo "http ${ip}:${p} => ${code} | $(head -c 100 /tmp/b.out | tr '\n' ' ') | err=$(head -c 60 /tmp/e.out)" >> out4/probe_port.txt
+              code=$(curl -skS -m 8 -o /tmp/b.out -w '%{http_code} %{size_download} %{time_connect}' "https://${ip}:${p}/" 2>/tmp/e.out)
+              echo "https ${ip}:${p} => ${code} | $(head -c 100 /tmp/b.out | tr '\n' ' ') | err=$(head -c 60 /tmp/e.out)" >> out4/probe_port.txt
+            done
+          done
+          for d in mainnet-coolify-new.dealpulley.com prod-coolify-rack.dealpulley.com mainnet-coolify.dealpulley.com garden-prod.dealpulley.com garden-staging.dealpulley.com makebitcoingreatagain.dev spark.flashnet.xyz sparkscan.io coolify.btcfi.wtf; do
+            code=$(curl -s -m 40 -A "$UA" -o "out4/sdc_${d}.json" -w '%{http_code}' "https://api.subdomain.center/?domain=${d}")
+            echo "sdc ${d} ${code} $(wc -c < out4/sdc_${d}.json)" >> out4/status.txt
+            sleep 1
+          done
+          for q in makebitcoingreatagain.dev mainnet-coolify-new.dealpulley.com garden-prod.dealpulley.com garden-staging.dealpulley.com prod-coolify-rack.dealpulley.com coolify.btcfi.wtf spark.flashnet.xyz; do
+            code=$(curl -s -m 30 -A "$UA" -o "out4/ht_${q}.txt" -w '%{http_code}' "https://api.hackertarget.com/hostsearch/?q=${q}")
+            echo "ht ${q} ${code} $(wc -c < out4/ht_${q}.txt)" >> out4/status.txt
+            sleep 1
+          done
+          for q in '%25.amm.flashnet.xyz' '%25.admin.flashnet.xyz'; do
+            f=$(echo "$q" | tr -c 'A-Za-z0-9.' '_')
+            code=$(curl -s -m 90 -A "$UA" -o "out4/crt_${f}.json" -w '%{http_code}' "https://crt.sh/?q=${q}&output=json")
+            echo "crt ${q} ${code} $(wc -c < out4/crt_${f}.json)" >> out4/status.txt
+            sleep 2
+          done
+          code=$(curl -s -m 30 -A "$UA" -o out4/flashnet_ping.txt -w '%{http_code}' "https://api.flashnet.xyz/v1/ping")
+          echo "api.flashnet.xyz/v1/ping ${code} $(wc -c < out4/flashnet_ping.txt)" >> out4/status.txt
+          git config user.email "collector@users.noreply.github.com"
+          git config user.name "collector"
+          git add out4
+          git commit -m "final $(date -u +%FT%TZ)" || true
+          git push || true
